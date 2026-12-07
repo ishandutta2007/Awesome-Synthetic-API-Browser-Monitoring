@@ -133,3 +133,5 @@ This repository is a curated list for informational purposes only. All product n
 <p align="center">
   <sub>Last updated: December 2026 • Maintained by <a href="https://github.com/ishandutta2007">ishandutta2007</a> • Part of <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome">Awesome-Awesome-Awesome</a></sub>
 </p>
+# Awesome-Synthetic-API-Browser-Monitoring
+
