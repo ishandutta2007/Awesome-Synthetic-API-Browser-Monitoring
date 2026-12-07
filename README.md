@@ -54,9 +54,9 @@ The **Synthetic API & Browser Monitoring** market is estimated at **$2.8–3.5B 
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Badges link to stargazers page. Star counts as of Dec 2026.*
+*Sorted by GitHub_Stars (descending). Badges link to stargazers page. Stars_Counts as of Dec 2026.*
 
-| Stars | Project | Category | Description |
+| GitHub_Stars | Project | Category | Description |
 |-------|---------|----------|-------------|
 | [![Microsoft Playwright Stars](https://img.shields.io/github/stars/microsoft/playwright?style=social&color=white)](https://github.com/microsoft/playwright/stargazers) | **[Microsoft Playwright](https://github.com/microsoft/playwright)** | Browser + API Testing | Industry-leading E2E browser & API testing framework supporting Chromium, Firefox, WebKit with auto-waiting, tracing, `APIRequestContext`. |
 | [![Puppeteer Stars](https://img.shields.io/github/stars/puppeteer/puppeteer?style=social&color=white)](https://github.com/puppeteer/puppeteer/stargazers) | **[Puppeteer](https://github.com/puppeteer/puppeteer)** | Browser Automation | Official Node.js library from Chrome DevTools providing high-level APIs to automate headless Chrome/Firefox for synthetic checks & screenshots. |
@@ -81,7 +81,7 @@ The **Synthetic API & Browser Monitoring** market is estimated at **$2.8–3.5B 
 
 ### 📦 Additional Strong Open-Source Options
 
-| Stars | Project | Category | Description |
+| GitHub_Stars | Project | Category | Description |
 |-------|---------|----------|-------------|
 | [![Selenoid Stars](https://img.shields.io/github/stars/aerokube/selenoid?style=social&color=white)](https://github.com/aerokube/selenoid/stargazers) | **[Selenoid (Aerokube)](https://github.com/aerokube/selenoid)** | Selenium Grid | Lightweight Go Selenium Hub launching isolated browsers in ephemeral Docker containers with video recording. |
 | [![Newman Stars](https://img.shields.io/github/stars/postmanlabs/newman?style=social&color=white)](https://github.com/postmanlabs/newman/stargazers) | **[Newman (Postman CLI Runner)](https://github.com/postmanlabs/newman)** | API Collection Runner | Run scheduled multi-step Postman API collections as synthetic uptime checks in CI/cron. |
@@ -97,7 +97,7 @@ The **Synthetic API & Browser Monitoring** market is estimated at **$2.8–3.5B 
 
 1. **Fork** the repo.
 2. **Add/edit** entries in `README.md` (follow existing table format).
-3. **Include**: name, link, 1–2 sentence description, category, pricing/free tier (SaaS) or stars (OSS).
+3. **Include**: name, link, 1–2 sentence description, category, pricing/free tier (SaaS) or GitHub_Stars (OSS).
 4. **Submit PR** with a short explanation.
 
 ⭐ **Star the repo** if you find it useful!
