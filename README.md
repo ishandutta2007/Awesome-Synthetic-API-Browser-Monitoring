@@ -49,6 +49,7 @@ The **Synthetic API & Browser Monitoring** market is estimated at **$2.8–3.5B 
 | 8 | **[Pingdom (by SolarWinds)](https://pingdom.com)** | Uptime + Browser + API | $10/mo (Starter) – 10 uptime + 1 transaction check | 14-day trial: 100 uptime checks, 1 transaction, 10 SMS/mo | **Part of SolarWinds ($2.5B market cap) / ~$100M ARR** (est.) | Established website/API monitoring: global uptime probing, synthetic transaction checks, page speed diagnostics, instant alerting. |
 | 9 | **[Ghost Inspector](https://ghostinspector.com)** | Browser (No-code) | $99/mo (Startup) – 100 test runs/mo, 3 users | 14-day trial: unlimited tests, 100 runs/mo, 3 users | **Private / ~$15M ARR** (est.) | Automated browser testing & synthetic monitoring: no-code recorder, scheduled API/UI runs, visual screenshot comparisons. |
 | 10 | **[UptimeRobot](https://uptimerobot.com)** | Uptime (HTTP/Ping/Port/SSL) | $7/mo (Pro) – 50 monitors, 1-min intervals, 50 SMS/mo | **Free forever: 50 monitors, 5-min intervals, HTTP/keyword/ping/port/SSL, public status page** | **Bootstrapped / ~$8M ARR** (est.) | Popular cloud uptime monitoring supporting HTTP(s), keyword, ping, port, cron/heartbeat, SSL expiration checks with public status pages. |
+| 11 | **[Upwatchly](https://upwatchly.com/playwright-monitoring/)** | Browser + API | $9/mo (Solo for scheduled browser checks) | 10 browser test runs, 20 uptime monitors at 5-minute intervals | Bootstrapped, revenue undisclosed | Runs Playwright tests in Chromium and shows step timings, failed requests and screenshots. |
 
 ---
 
